@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "package.json",
+      "use": "@vercel/next"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/comprehensive-whitepaper.md",
+      "dest": "/public/comprehensive-whitepaper.md"
+    },
+    {
+      "src": "/whitepaper.pdf",
+      "dest": "/public/whitepaper.pdf"
+    }
+  ]
+}

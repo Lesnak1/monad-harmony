@@ -1,0 +1,93 @@
+%PDF-1.4
+1 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+
+2 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R]
+/Count 1
+>>
+endobj
+
+3 0 obj
+<<
+/Type /Page
+/Parent 2 0 R
+/MediaBox [0 0 612 792]
+/Contents 4 0 R
+/Resources <<
+/Font <<
+/F1 5 0 R
+>>
+>>
+>>
+endobj
+
+4 0 obj
+<<
+/Length 500
+>>
+stream
+BT
+/F1 24 Tf
+100 700 Td
+(Monad Harmony Whitepaper) Tj
+0 -50 Td
+/F1 16 Tf
+(Proof-of-Parallel-Life Protocol) Tj
+0 -50 Td
+/F1 12 Tf
+(Version 1.0 - March 2024) Tj
+0 -100 Td
+(Executive Summary:) Tj
+0 -30 Td
+(Monad Harmony introduces the world's first blockchain-integrated) Tj
+0 -20 Td
+(smartwatch featuring Proof-of-Parallel-Life protocol.) Tj
+0 -50 Td
+(Key Features:) Tj
+0 -30 Td
+(- Dual-thread validation system) Tj
+0 -20 Td
+(- Harmony Mesh Network) Tj
+0 -20 Td
+(- Biometric security) Tj
+0 -20 Td
+(- mJoule token mining) Tj
+0 -50 Td
+(For the complete whitepaper, visit:) Tj
+0 -20 Td
+(https://harmony.monad.xyz/whitepaper) Tj
+ET
+endstream
+endobj
+
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+>>
+endobj
+
+xref
+0 6
+0000000000 65535 f 
+0000000010 00000 n 
+0000000053 00000 n 
+0000000110 00000 n 
+0000000251 00000 n 
+0000000802 00000 n 
+trailer
+<<
+/Size 6
+/Root 1 0 R
+>>
+startxref
+869
+%%EOF
