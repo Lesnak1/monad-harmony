@@ -11,7 +11,10 @@
     "lint": "next lint",
     "type-check": "tsc --noEmit",
     "format": "prettier --write .",
-    "analyze": "ANALYZE=true next build"
+    "analyze": "ANALYZE=true next build",
+    "generate-whitepaper": "node scripts/simple-pdf-generator.js && node scripts/html-to-pdf.js",
+    "generate-whitepaper-html": "node scripts/simple-pdf-generator.js",
+    "generate-whitepaper-pdf": "node scripts/html-to-pdf.js"
   },
   "dependencies": {
     "@tailwindcss/forms": "^0.5.7",
@@ -23,10 +26,15 @@
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.1.1",
     "framer-motion": "^11.3.19",
+    "fs-extra": "^11.3.1",
+    "jspdf": "^3.0.2",
     "lucide-react": "^0.417.0",
+    "markdown-it": "^14.1.0",
     "next": "^14.2.5",
     "next-themes": "^0.3.0",
+    "pdfmake": "^0.2.20",
     "postcss": "^8.4.39",
+    "puppeteer-core": "^24.17.1",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "tailwind-merge": "^2.4.0",
